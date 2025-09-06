@@ -1,6 +1,0 @@
-pt\wit\calculator\config\KafkaListenerConfig.class
-pt\wit\calculator\consumer\CalculatorConsumer.class
-pt\wit\calculator\config\KafkaConfig.class
-pt\wit\calculator\config\KafkaTopicConfig.class
-pt\wit\calculator\service\CalcService.class
-pt\wit\calculator\CalculatorApplication.class
