@@ -1,0 +1,6 @@
+pt\wit\rest\controller\GlobalExceptionHandler.class
+pt\wit\rest\config\KafkaConfig.class
+pt\wit\rest\kafka\KafkaResponseListener.class
+pt\wit\rest\config\KafkaProducerConfig.class
+pt\wit\rest\RestApplication.class
+pt\wit\rest\controller\CalcController.class
